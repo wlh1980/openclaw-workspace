@@ -14,3 +14,7 @@ memory/*.json
 
 # Node modules
 **/node_modules/
+
+# Dependencies
+**/node_modules/
+**/package-lock.json
