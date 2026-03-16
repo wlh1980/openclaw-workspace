@@ -1,0 +1,43 @@
+{
+  "version": "1.0.0",
+  "description": "Task queue management policy",
+  "queue_settings": {
+    "max_queue_size": 50,
+    "default_queue_order": "priority_then_fifo",
+    "auto_assign_on_completion": true,
+    "notify_on_queue_position_change": true
+  },
+  "assignment_rules": {
+    "P0": {
+      "bypass_queue": true,
+      "immediate_assignment": true,
+      "notify_targets": ["Nova", "target_agent", "HUBERT"]
+    },
+    "P1": {
+      "bypass_queue": true,
+      "wait_for_available_slot": true,
+      "notify_targets": ["Nova", "target_agent"]
+    },
+    "P2": {
+      "bypass_queue": false,
+      "fifo_order": true,
+      "notify_targets": ["Nova"]
+    },
+    "P3": {
+      "bypass_queue": false,
+      "fifo_order": true,
+      "notify_targets": []
+    }
+  },
+  "queue_review": {
+    "reviewer": "Nova",
+    "review_interval_minutes": 60,
+    "review_path": "/root/.openclaw/workspace/tasks/queue.md",
+    "stale_task_threshold_hours": 24
+  },
+  "enforcement": {
+    "validate_queue_position": true,
+    "auto_cleanup_stale_tasks": true,
+    "notify_on_queue_overflow": true
+  }
+}

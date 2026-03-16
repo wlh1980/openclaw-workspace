@@ -1,0 +1,58 @@
+{
+  "version": "1.0.0",
+  "description": "Task priority matrix and interrupt rules",
+  "priorities": {
+    "P0": {
+      "name": "Critical",
+      "interrupt_rule": "immediate",
+      "response_timeout_minutes": 5,
+      "examples": ["production_outage", "data_loss", "security_breach"],
+      "requires_approval_from": [],
+      "bypass_queue": true,
+      "preempt_current_task": true,
+      "notify_targets": ["Nova", "target_agent", "HUBERT"]
+    },
+    "P1": {
+      "name": "High",
+      "interrupt_rule": "after_current_slot",
+      "response_timeout_minutes": 60,
+      "examples": ["hubert_direct_request", "blocks_other_task"],
+      "requires_approval_from": ["Nova"],
+      "bypass_queue": true,
+      "preempt_current_task": false,
+      "notify_targets": ["Nova", "target_agent"]
+    },
+    "P2": {
+      "name": "Normal",
+      "interrupt_rule": "queue_fifo",
+      "response_timeout_minutes": 240,
+      "examples": ["regular_development", "feature_request"],
+      "requires_approval_from": ["Nova"],
+      "bypass_queue": false,
+      "preempt_current_task": false,
+      "notify_targets": ["Nova"]
+    },
+    "P3": {
+      "name": "Low",
+      "interrupt_rule": "queue_fifo",
+      "response_timeout_minutes": 1440,
+      "examples": ["optimization", "documentation", "tech_debt"],
+      "requires_approval_from": [],
+      "bypass_queue": false,
+      "preempt_current_task": false,
+      "notify_targets": []
+    }
+  },
+  "escalation_rules": {
+    "P0_no_response_minutes": 10,
+    "P1_no_response_minutes": 120,
+    "P2_no_response_minutes": 480,
+    "escalation_target": "Nova",
+    "final_escalation_target": "HUBERT"
+  },
+  "enforcement": {
+    "validate_priority_on_assignment": true,
+    "log_priority_changes": true,
+    "require_escalation_reason": true
+  }
+}

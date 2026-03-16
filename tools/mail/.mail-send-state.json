@@ -1,0 +1,214 @@
+{
+  "sends": [
+    {
+      "ts": 1773474437300,
+      "fp": "0ddd97033bd078ab5b49ed35c4a196f3b88ea97ca78aa60469b25ddbfa9cd2ab",
+      "to": "hubert@restosuite.ai",
+      "subject": "Bob Morning Data Summary (Excel) - 2026-03-14",
+      "messageId": "<c9bf017d-40c1-8d5d-94bc-a804ff5c0cbe@restosuite.sg>"
+    },
+    {
+      "ts": 1773474677708,
+      "fp": "73afcb42e6ac4fa14f6e8729efa90b79d3ad8d48519963763d58e7a289c337d1",
+      "to": "hubert@restosuite.ai",
+      "subject": "Bob - 三方四方渠道数据源整合（精简版Excel）",
+      "messageId": "<209350ee-c5cd-5b67-67f6-d0e86fa1c65a@restosuite.sg>"
+    },
+    {
+      "ts": 1773494151115,
+      "fp": "541b3f1ab209b7e54376e6be794878c2b80442bf0b4b0e0f6011e23efd286c91",
+      "to": "hubert@restosuite.ai",
+      "subject": "Bob - 精简版最终管理数据表 v1 (XLSX)",
+      "messageId": "<5b71a6dd-fedb-df52-99b2-698cb963ee21@restosuite.sg>"
+    },
+    {
+      "ts": 1773494542023,
+      "fp": "4a8ebb9b25d38f576b8eb5087dae90ba7cd3c7a8d1fe7111f4078a0aaae76d2a",
+      "to": "hubert@restosuite.ai",
+      "subject": "Bob - Ops_Master_Simplified_v1 (含 Expiry Date)",
+      "messageId": "<b6d913c6-e61f-1811-908a-d532c09fe199@restosuite.sg>"
+    },
+    {
+      "ts": 1773530121686,
+      "fp": "7283fb3d2da824f34ba8b9463a565607875fb4264316a769e38ce31bf42ea1fc",
+      "to": "hubert@restosuite.ai",
+      "subject": "[Nova] Top10 Skills + SG/MY Marketing Plan v1",
+      "messageId": "<4fd66723-6cf8-9504-aa8a-9aa00a6b2a59@restosuite.sg>"
+    },
+    {
+      "ts": 1773538440267,
+      "fp": "787512b2ea486f9e42cca0498051348785c3567e5f73c352e2f69106eb07b8cf",
+      "to": "hubert@restosuite.ai",
+      "subject": "[Nova] OpenClaw Top10 Skills（PDF）",
+      "messageId": "<61eacf8b-a0bc-efc1-7f70-c01902e1f16d@restosuite.sg>"
+    },
+    {
+      "ts": 1773538442377,
+      "fp": "ad6a8fe9b8474c6c41bbc225f721cddab6c7df21fe709d89e1db60dc3cad6879",
+      "to": "hubert@restosuite.ai",
+      "subject": "[Nova] 新加坡/马来西亚营销方案 v1（PDF）",
+      "messageId": "<76e533a2-6ee2-f804-9ac9-d18dc1749171@restosuite.sg>"
+    },
+    {
+      "ts": 1773550676543,
+      "fp": "e552eb33a8911f00d5bd2151178cd3add2716e279990a1c34cf131977bf998ee",
+      "to": "cuber@resto.ai",
+      "subject": "[Daily][Nora] 2026-03-15 21:00 SGT Progress Checklist",
+      "messageId": "<0f88ff60-c139-526b-fb5f-32e8e573cde3@restosuite.sg>"
+    },
+    {
+      "ts": 1773550679084,
+      "fp": "2cff3a0bd77c5801c026b2561bacd6f029e2662e6c025738ed9b13196aef0580",
+      "to": "cuber@resto.ai",
+      "subject": "[Daily][Bob] 2026-03-15 21:00 SGT Progress Checklist",
+      "messageId": "<01394050-56f3-4eac-faa9-8ca031b38355@restosuite.sg>"
+    },
+    {
+      "ts": 1773550682163,
+      "fp": "bb97fee7e64fcb136cf0aef2e7771e4bb79995f45188318958a4cab995e1e248",
+      "to": "cuber@resto.ai",
+      "subject": "[Daily][Benedict] 2026-03-15 21:00 SGT Progress Checklist",
+      "messageId": "<3c967853-6ec8-3c7a-8dfc-e451f0a187d5@restosuite.sg>"
+    },
+    {
+      "ts": 1773550683517,
+      "fp": "bb276dacc514aa7534d249bb1ce404627e20ec42a0829e78d34afe6f99060c98",
+      "to": "cuber@resto.ai",
+      "subject": "[Daily][Mary] 2026-03-15 21:00 SGT Progress Checklist",
+      "messageId": "<ce6e6b5c-c404-0197-8405-505c4efa200d@restosuite.sg>"
+    },
+    {
+      "ts": 1773550685686,
+      "fp": "a9ad79783b1c6aab86673cc1448ca6e038d32173c4e160810937359bd5f14578",
+      "to": "cuber@resto.ai",
+      "subject": "[Daily][Chris] 2026-03-15 21:00 SGT Progress Checklist",
+      "messageId": "<99e8ebe4-7958-0e93-0560-b9655c1ca31d@restosuite.sg>"
+    },
+    {
+      "ts": 1773554190649,
+      "fp": "cd77259a4c2fc4fe29d2eb1abf32414b52a0b55f5945325c7ef1aace7976d266",
+      "to": "hubert@restosuite.ai",
+      "subject": "[Daily][Nora] 2026-03-15 21:00 SGT Progress Checklist",
+      "messageId": "<649475b1-c403-a63d-8df3-3da165d149b2@restosuite.sg>"
+    },
+    {
+      "ts": 1773554192249,
+      "fp": "98c5b927e8eb66fe9996ee3e9f4078a054a2e41cc74048a5eac4b249f41251df",
+      "to": "hubert@restosuite.ai",
+      "subject": "[Daily][Bob] 2026-03-15 21:00 SGT Progress Checklist",
+      "messageId": "<bbedb2a4-8cd6-3f3d-4b42-93f2041f91e4@restosuite.sg>"
+    },
+    {
+      "ts": 1773554193640,
+      "fp": "4b0c9b4dbae9e0dc535ba677cc38f836122a55505aad8cba4bafbe1eb0050b47",
+      "to": "hubert@restosuite.ai",
+      "subject": "[Daily][Benedict] 2026-03-15 21:00 SGT Progress Checklist",
+      "messageId": "<6b52d360-aca5-e401-f08d-404107ddf0cf@restosuite.sg>"
+    },
+    {
+      "ts": 1773554194951,
+      "fp": "c3fb36a240487f70dab08ec96fc921f2a16fef5138cc898f9ef4a0c3c8825ce8",
+      "to": "hubert@restosuite.ai",
+      "subject": "[Daily][Mary] 2026-03-15 21:00 SGT Progress Checklist",
+      "messageId": "<6da7ac9d-a58e-1a60-ced2-d3c8fad4bf87@restosuite.sg>"
+    },
+    {
+      "ts": 1773554196259,
+      "fp": "057e5a23034111a8d38181f89b00f01e8236ab8d87931b24a02794238f5e5ea1",
+      "to": "hubert@restosuite.ai",
+      "subject": "[Daily][Chris] 2026-03-15 21:00 SGT Progress Checklist",
+      "messageId": "<a4a96159-6023-c705-3396-a8851b0abe28@restosuite.sg>"
+    },
+    {
+      "ts": 1773558602535,
+      "fp": "ad5fd353d39762e39020cd8f29fa786ab9b69444dce2f84158759f4abc2ebaaa",
+      "to": "hubert@restosuite.ai",
+      "subject": "[Daily][Nora] 2026-03-15 21:00 SGT Progress (PDF)",
+      "messageId": "<cf97dd67-61fd-6eeb-db67-71abd1d2bfca@restosuite.sg>"
+    },
+    {
+      "ts": 1773558606274,
+      "fp": "298e80f71c0b99c8e4bd6c190b183af82a05ae7b3a0572b65ab9df809b38e567",
+      "to": "hubert@restosuite.ai",
+      "subject": "[Daily][Bob] 2026-03-15 21:00 SGT Progress (PDF)",
+      "messageId": "<e89f78ca-1438-832d-3e9a-0da594bcdec9@restosuite.sg>"
+    },
+    {
+      "ts": 1773558608368,
+      "fp": "8b3e320a733e40d2ce1da5c9f9a4823986aa1a603d58d2a7cbef8eae86084a1a",
+      "to": "hubert@restosuite.ai",
+      "subject": "[Daily][Benedict] 2026-03-15 21:00 SGT Progress (PDF)",
+      "messageId": "<baa2680c-79b7-c327-d10b-319205fa44d3@restosuite.sg>"
+    },
+    {
+      "ts": 1773558610599,
+      "fp": "503226a16ffdfa6de41bbc71bf6dc892578d51aed0c13891c93474155d7f2c34",
+      "to": "hubert@restosuite.ai",
+      "subject": "[Daily][Mary] 2026-03-15 21:00 SGT Progress (PDF)",
+      "messageId": "<b9c65497-8acc-8034-b201-2bea45138bae@restosuite.sg>"
+    },
+    {
+      "ts": 1773558612779,
+      "fp": "a60ec8ed1b4b5cb8f45a011d920474bd3f8481d1059c477fd91d362df6a12dc5",
+      "to": "hubert@restosuite.ai",
+      "subject": "[Daily][Chris] 2026-03-15 21:00 SGT Progress (PDF)",
+      "messageId": "<45825693-0193-4c87-3b4f-9a70c1207d72@restosuite.sg>"
+    },
+    {
+      "ts": 1773560125712,
+      "fp": "4fc645f848f31628a494fc2c6899707a801d3a2e155c0c86f8726af91dea165b",
+      "to": "hubert@restosuite.ai",
+      "subject": "[Daily][TEAM-ALL] 2026-03-15 21:00 SGT Consolidated Progress (PDF)",
+      "messageId": "<13c3b577-9c39-3794-64be-3abfc4002467@restosuite.sg>"
+    },
+    {
+      "ts": 1773561135160,
+      "fp": "e0d1672dd122ca1b2b7c80952ed06be315eca30a98165fe6b7c8561345d4969c",
+      "to": "hubert@restosuite.ai",
+      "subject": "【团队日报汇总】2026-03-15 21:00 (SGT)",
+      "messageId": "<ec9f0f62-1b85-ae4e-b153-c85aebdfe76d@restosuite.sg>"
+    },
+    {
+      "ts": 1773561163798,
+      "fp": "e0d1672dd122ca1b2b7c80952ed06be315eca30a98165fe6b7c8561345d4969c",
+      "to": "hubert@restosuite.ai",
+      "subject": "【团队日报汇总】2026-03-15 21:00 (SGT)",
+      "messageId": "<86288b85-5812-627b-6bba-66af452c2c1f@restosuite.sg>"
+    },
+    {
+      "ts": 1773561206581,
+      "fp": "d6490c9146e0f498ae89d5ca2b5641a76097798e01a0c658c4898f1db9d26df4",
+      "to": "hubert@restosuite.ai",
+      "subject": "【团队日报详细汇总】2026-03-15 21:00 (SGT)",
+      "messageId": "<0c01edec-63bb-3c51-8e34-fd8b85fea2bf@restosuite.sg>"
+    },
+    {
+      "ts": 1773563835022,
+      "fp": "c6d8d14469cbca14fc2dbb0e0875588d8223d98b837d44ec6abfe0432e662027",
+      "to": "hubert@restosuite.ai",
+      "subject": "【确认事项PDF汇总】2026-03-15",
+      "messageId": "<9b48f1ad-dfe9-9ff2-79e5-f2ea490a4073@restosuite.sg>"
+    },
+    {
+      "ts": 1773564111197,
+      "fp": "5a3a1da6b1647fd19af6e7c6cc6bf11a1bc6cba0839a71f54b8ea594bc956499",
+      "to": "hubert@restosuite.ai",
+      "subject": "[Nora] 【团队日报详细汇总】2026-03-15 21:00 (SGT)",
+      "messageId": "<da423850-e71d-c4d5-117f-a24db19e5478@restosuite.sg>"
+    },
+    {
+      "ts": 1773564300265,
+      "fp": "acde03c971babf53cce416411d9b8ffc874ff3a5dfa5eb6ad7786130f6a67642",
+      "to": "hubert@restosuite.ai",
+      "subject": "[Nora] 【团队管理汇总】2026-03-15 21:00 (SGT)",
+      "messageId": "<3d2426a0-00ae-74e1-12b3-b9794c48077f@restosuite.sg>"
+    },
+    {
+      "ts": 1773564326574,
+      "fp": "161e58650fe0d9bd7af188b25a5074798e679d96cb3f5cb49900dd0fefe98480",
+      "to": "hubert@restosuite.ai",
+      "subject": "[Nova] 【团队管理汇总】2026-03-15 21:00 (SGT)",
+      "messageId": "<3d630908-e329-47f8-3600-a31d1a48aaf3@restosuite.sg>"
+    }
+  ]
+}

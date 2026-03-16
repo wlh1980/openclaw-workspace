@@ -1,0 +1,31 @@
+{
+  "choices": [
+    {
+      "message": {
+        "content": "The image shows the \u201cAPI Key Management\u201d page of the AI Go Code platform, featuring a dark-themed UI. A left sidebar lists navigation options (e.g., API Key, Usage Statistics). The main area displays API pricing plans grouped by provider: Claude (highlighted with 5 sub-plans), OpenAI (2 sub-plans), and Gemini (2 sub-plans). Each plan card includes model name, price per unit (e.g., \u201c2.5 \u5757 / 1 \u7f8e\u5143\u201d), and usage notes. The highlighted Claude section details variants like \u201cClaude Max (OpenClaw \u4e13\u7528)\u201d and \u201cClaude \u901a\u7528\u578b\u201d.",
+        "reasoning_content": "",
+        "role": "assistant"
+      },
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null
+    }
+  ],
+  "object": "chat.completion",
+  "usage": {
+    "prompt_tokens": 1031,
+    "completion_tokens": 137,
+    "total_tokens": 1168,
+    "prompt_tokens_details": {
+      "image_tokens": 1002,
+      "text_tokens": 29
+    },
+    "completion_tokens_details": {
+      "text_tokens": 137
+    }
+  },
+  "created": 1773577773,
+  "system_fingerprint": null,
+  "model": "qwen3-vl-plus",
+  "id": "chatcmpl-82027cd5-63fd-9dc0-99e5-7e387f3762fe"
+}

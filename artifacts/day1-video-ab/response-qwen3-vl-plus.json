@@ -1,0 +1,10 @@
+{
+  "error": {
+    "message": "<400> InternalError.Algo.InvalidParameter: Invalid video file.",
+    "type": "invalid_request_error",
+    "param": null,
+    "code": "invalid_parameter_error"
+  },
+  "id": "chatcmpl-d992b0d3-5d12-9ed4-829e-e35979883f88",
+  "request_id": "d992b0d3-5d12-9ed4-829e-e35979883f88"
+}

@@ -1,0 +1,16 @@
+# Sensitive data
+backups/
+.trash/
+*.pdf
+
+# Large media files
+artifacts/day1-video-ab/*.mp4
+artifacts/day1-video-ab/*.mov
+artifacts/day1-video-ab/*.avi
+
+# OpenClaw state
+.openclaw/
+memory/*.json
+
+# Node modules
+**/node_modules/

@@ -1,0 +1,27 @@
+确认事项汇总（2026-03-15）
+
+1) 团队与渠道
+- Discord 多频道路由已打通并稳定。
+- 你只对接 Nova + Bob Architect，其他角色内部协同。
+
+2) 技能与流程
+- 先完成两个核心 Skill：
+  - product-learning-accelerator
+  - handoff-daily-report-automation
+- 通过灰度门后，再扩展到角色专属技能。
+- Skill-first策略已落地：先标技能，再开发。
+
+3) 模型策略（灰度）
+- Bob1: qwen3-coder-plus（关键质量兜底）
+- Bob2/3/4/5: qwen3-coder-next（成本优先）
+- 2天后做对比评估，决策Bob1是否继续保留coder-plus。
+
+4) 报告机制
+- 每天21:00（GMT+8）发送一封团队汇总PDF邮件。
+- 中文内容，包含每位成员详细进展，不再仅给链接。
+
+5) Notion
+- Integration 已配置并验证可用。
+- Notion 企业级样式标准已定义并下发。
+
+以上为当前确认的执行基线。

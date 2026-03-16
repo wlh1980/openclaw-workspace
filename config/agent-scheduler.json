@@ -1,0 +1,91 @@
+{
+  "version": "1.0.0",
+  "description": "Agent time-slot scheduling and focus protection configuration",
+  "timezone": "Asia/Singapore",
+  "default_slot_duration_minutes": 120,
+  "min_slot_duration_minutes": 30,
+  "max_slot_duration_minutes": 240,
+  "agents": {
+    "Bob1": {
+      "default_mode": "focused",
+      "max_concurrent_tasks": 1,
+      "buffer_between_slots_minutes": 15
+    },
+    "Bob2": {
+      "default_mode": "focused",
+      "max_concurrent_tasks": 1,
+      "buffer_between_slots_minutes": 15
+    },
+    "Bob3": {
+      "default_mode": "focused",
+      "max_concurrent_tasks": 2,
+      "buffer_between_slots_minutes": 10
+    },
+    "Bob4": {
+      "default_mode": "focused",
+      "max_concurrent_tasks": 1,
+      "buffer_between_slots_minutes": 15
+    },
+    "Bob5": {
+      "default_mode": "available",
+      "max_concurrent_tasks": 2,
+      "buffer_between_slots_minutes": 10
+    },
+    "Benedict": {
+      "default_mode": "deep_work",
+      "max_concurrent_tasks": 1,
+      "buffer_between_slots_minutes": 30,
+      "learning_block_hours": 5
+    },
+    "Nova": {
+      "default_mode": "available",
+      "max_concurrent_tasks": 5,
+      "buffer_between_slots_minutes": 5,
+      "coordinator_override": true
+    },
+    "Chris": {
+      "default_mode": "available",
+      "max_concurrent_tasks": 3,
+      "buffer_between_slots_minutes": 10
+    },
+    "Mary": {
+      "default_mode": "available",
+      "max_concurrent_tasks": 3,
+      "buffer_between_slots_minutes": 10
+    }
+  },
+  "modes": {
+    "focused": {
+      "interruptible": false,
+      "allowed_interrupt_priorities": ["P0"],
+      "notification_quiet": true,
+      "description": "Focus mode - only P0 critical interrupts allowed"
+    },
+    "deep_work": {
+      "interruptible": false,
+      "allowed_interrupt_priorities": ["P0"],
+      "notification_quiet": true,
+      "heartbeat_suppress": true,
+      "description": "Deep work mode - no interrupts except P0, heartbeat suppressed"
+    },
+    "available": {
+      "interruptible": true,
+      "allowed_interrupt_priorities": ["P0", "P1"],
+      "notification_quiet": false,
+      "description": "Available mode - can accept P0 and P1 tasks"
+    }
+  },
+  "enforcement_rules": {
+    "new_task_assignment": {
+      "check_agent_mode": true,
+      "respect_max_concurrent": true,
+      "respect_buffer_time": true,
+      "queue_if_unavailable": true
+    },
+    "interrupt_validation": {
+      "require_priority_justification": true,
+      "log_all_interrupts": true,
+      "notify_coordinator_on_interrupt": true
+    }
+  }
+}

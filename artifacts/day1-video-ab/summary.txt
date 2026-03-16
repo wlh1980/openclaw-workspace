@@ -1,0 +1,13 @@
+Test Date: 2026-03-15T12:27:52+00:00
+Video: day1.mp4 (500KB sample from start)
+Prompt: Describe what you see in this video clip: scene/location, people/objects, main action. Under 100 words.
+
+qwen3.5-plus:
+  Status: ERROR
+  Time: 5s
+  Content: 
+
+qwen3-vl-plus:
+  Status: ERROR
+  Time: 4s
+  Content: 

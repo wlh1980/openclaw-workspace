@@ -1,0 +1,67 @@
+{
+  "version": "1.0.0",
+  "description": "Interrupt protocol configuration",
+  "interrupt_workflow": {
+    "steps": [
+      {
+        "order": 1,
+        "action": "validate_priority",
+        "config": "task-priority-rules.json"
+      },
+      {
+        "order": 2,
+        "action": "check_agent_state",
+        "config": "agent-scheduler.json"
+      },
+      {
+        "order": 3,
+        "action": "save_current_task_state",
+        "path": "/root/.openclaw/workspace/tasks/paused/"
+      },
+      {
+        "order": 4,
+        "action": "log_interrupt_event",
+        "path": "/root/.openclaw/workspace/tasks/state-log.md"
+      },
+      {
+        "order": 5,
+        "action": "assign_new_task",
+        "notify": ["Nova", "target_agent"]
+      }
+    ]
+  },
+  "resume_workflow": {
+    "trigger": "emergency_task_complete",
+    "steps": [
+      {
+        "order": 1,
+        "action": "restore_paused_task",
+        "priority_boost": "P1"
+      },
+      {
+        "order": 2,
+        "action": "log_resume_event",
+        "path": "/root/.openclaw/workspace/tasks/state-log.md"
+      },
+      {
+        "order": 3,
+        "action": "notify_agent",
+        "message_template": "Task {task_id} resumed with P1 priority"
+      }
+    ]
+  },
+  "interrupt_reason_codes": [
+    "production_incident",
+    "security_alert",
+    "hubert_urgent_request",
+    "dependency_blocker",
+    "data_corruption",
+    "service_outage"
+  ],
+  "enforcement": {
+    "require_reason_code": true,
+    "auto_save_state": true,
+    "notify_on_interrupt": true,
+    "log_all_interrupts": true
+  }
+}

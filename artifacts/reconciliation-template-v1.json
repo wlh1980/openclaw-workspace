@@ -1,0 +1,16 @@
+[
+  {
+    "customer_master_id": "示例: CUST-0001",
+    "group_id": "420000090",
+    "uid": "",
+    "outlet_id": "",
+    "raw_company_name": "AB INITIO CONCEPTS PTE. LTD.",
+    "normalized_company_name": "ab initio concepts pte. ltd.",
+    "project_name": "",
+    "raw_outlet_name": "AB INITIO CONCEPTS PTE. LTD.",
+    "normalized_outlet_name": "ab initio concepts pte. ltd.",
+    "country": "Singapore",
+    "sales_owner": "Derrick",
+    "notes": "模板示例行，可删除"
+  }
+]

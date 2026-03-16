@@ -1,0 +1,42 @@
+{
+  "version": "1.0.0",
+  "description": "Agent continuity protection and stall detection",
+  "agent_continuity": {
+    "max_idle_time_minutes": 120,
+    "max_task_duration_hours": 8,
+    "mandatory_break_after_hours": 4,
+    "break_duration_minutes": 15
+  },
+  "stall_detection": {
+    "warning_threshold_minutes": 60,
+    "critical_threshold_minutes": 120,
+    "action_on_warning": "notify_nova",
+    "action_on_critical": "notify_nova_and_hubert"
+  },
+  "context_preservation": {
+    "auto_save_interval_minutes": 30,
+    "save_path": "/root/.openclaw/workspace/tasks/paused/",
+    "include_files": true,
+    "include_session_notes": true
+  },
+  "handoff_requirements": {
+    "mandatory_fields": [
+      "timestamp",
+      "from_agent",
+      "to_agent",
+      "task",
+      "decision",
+      "changed_files",
+      "artifacts",
+      "risks_or_blockers",
+      "next_owner"
+    ],
+    "bridge_path": "/root/.openclaw/workspace/bridge/"
+  },
+  "enforcement": {
+    "check_continuity_on_heartbeat": true,
+    "auto_save_context": true,
+    "validate_handoff_completeness": true,
+    "alert_on_stall": true
+  }
+}

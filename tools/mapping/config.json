@@ -1,0 +1,18 @@
+{
+  "inputs": {
+    "larkWorkbook": "/root/.openclaw/media/inbound/新加坡客户管理CRM---790b492e-9b5c-47eb-bdea-8d22e91d82f8.xlsx",
+    "larkSheet": "Outlet Information",
+    "hubspotCompaniesCsv": "/root/.openclaw/media/inbound/hubspot-crm-exports-all-companies-2026-03-13---32012bb5-61fd-4570-bea5-49a1076e62b6.csv",
+    "hubspotDealsCsv": "/root/.openclaw/media/inbound/hubspot-crm-exports-all-deals-2026-03-13---153ff2eb-156a-4736-8a10-614e02d41b7a.csv"
+  },
+  "rules": {
+    "maxMatchesPreview": 3,
+    "requireExpiryDate": true,
+    "highlightEmoji": "⚠️ CHECK"
+  },
+  "outputs": {
+    "json": "/root/.openclaw/workspace/artifacts/mapping/Company_Outlet_Mapping_latest.json",
+    "xlsx": "/root/.openclaw/workspace/artifacts/mapping/Company_Outlet_Mapping_latest.xlsx",
+    "summary": "/root/.openclaw/workspace/artifacts/mapping/Mapping_Summary_latest.json"
+  }
+}
